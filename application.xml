@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<!-- NMML reference: https://gist.github.com/1763850 -->
+	
+	<!-- metadata, make sure 'package' is at least 3 segments (ie. com.mycompany.myproject) -->
+	<meta title="SuperKart" package="SuperKart" version="1.0.0" company="Godjam - QilinEggs" />
+	
+	<!-- output -->
+	<app main="Main" file="SuperKart" path="bin" />
+	
+	<window background="#00ccff" fps="60" />
+	<window width="320" height="240" unless="mobile" />
+	<window orientation="landscape" vsync="false" antialiasing="0" if="cpp" />
+	
+	<!-- classpath, haxe libs -->
+	<source path="src" />
+	<haxelib name="openfl" />
+	<haxelib name="actuate" />
+	<haxelib name="haxepunk" />
+	
+	<!-- assets -->
+	<icon path="assets/openfl.svg" />
+	<assets path="assets/graphics" rename="gfx" include="*.png|*.jpg" />
+	<assets path="assets/audio" rename="sfx" include="*.mp3|*.ogg" />
+	<assets path="assets/font" rename="font" include="*.ttf" />
+	
+	<!-- optimize output
+	<haxeflag name="-dce full" /> -->
+	<renderMode>gpu</renderMode> 
+</project>
